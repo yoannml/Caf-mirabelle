@@ -1,0 +1,386 @@
+main{
+    max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #3b2a20;
+  background: #fbf6ee;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;;
+  line-height: 1.2;
+  margin: 0 0 0.75rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+a { 
+     text-decoration: none;
+     color: #b87f0c;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  padding: 1rem 1.5rem;
+  background: white;
+  border-bottom: 1px solid #e6dccd;
+}
+
+.header > a {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  padding: 0.5rem 1rem;
+  background: #3b2a20;
+  color: white;
+}
+
+.café-mirab {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #6b5648;
+}
+.naviga{
+    display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  color: #3b2a20;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+     
+}
+
+.naviga a {
+  color: var(--brun);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+.Caf{
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: orange;
+}
+
+.section-one{
+    display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+  padding-top: 3rem;
+  background-color: #1a3d2b;
+}
+
+
+
+.slogan{
+    font-size: clamp(2rem, 6vw, 3.4rem);
+  margin-bottom: 0.5rem;
+  color: white;
+}
+
+.galerie{
+    display: grid;
+     grid-template-columns: 1fr 1fr;
+}
+
+body {
+  margin: 0;                     /* enlève la marge blanche autour de la page */
+  font-family: Arial, sans-serif;
+  background-color: #ecf0ea;     /* fond vert très clair du bas */
+}
+
+
+.entete{
+    font-family: system-ui, sans-serif;
+}
+
+.nav-btn{
+   background-color: white;
+   border: 1px solid;
+   color: #1a3d2b;
+   padding: 12PX;
+   border-radius: 8px;
+   font-weight: 600;
+   font-size: 0.95rem;
+   text-align: center;
+   cursor: pointer;
+}
+.nav-btn: :hover{
+    
+    border-color: #1a3d2b;
+}
+
+.hero-text{
+    font-size: 1rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+    color: white;
+}
+
+.image-hero{
+    background-color: #c5d5c0;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1a3d2b;
+    font-size: 0.9rem;
+    width:50%;
+}
+
+
+.histoire-text{
+    font-size: ;
+    color: #4a4a4a;
+    margin-bottom: 15px;
+}
+
+section{
+    padding: 2.5rem 0;
+}
+
+.salle-hero{
+    margin: 1rem 0;
+}
+
+.horaires-card{
+    margin-top: 1.5rem;
+  padding: 1.25rem 1.5rem;
+  background: white;
+  border: 1px solid ;
+  border-radius: 15px;
+
+}
+
+.carte{
+     padding-bottom: 0;
+}
+
+.tableau {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  
+}
+
+td {
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid #e6dccd;
+  text-align: left;
+}
+
+tr:first-child td {
+  background: #3b2a20;
+  color: white;
+}
+
+tr:nth-child(even):not(:first-child) td {
+  background: cr;
+}
+
+td:last-child {
+  text-align: right;
+  white-space: nowrap;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  
+}
+
+img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+form {
+  display: grid;
+  gap: 1rem;
+  max-width: 600px;
+}
+
+.Réservation form > div,
+.Réservation .champ {
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+}
+
+.champ,
+.Réservation form > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+label {
+  font-weight: 600;
+}
+
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  font: inherit;
+  color: #3b2a20;
+  background: white;
+  border: 1px solid ;
+  border-radius: 8px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.bouton-envoyer {
+  justify-self: start;
+  padding: 0.8rem 1.75rem;
+  font: inherit;
+  font-weight: 700;
+  color: #3b2a20;
+  background: #e0a526;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.bouton-envoyer:hover,
+.bouton-envoyer:focus-visible {
+  background: #b87f0c;
+  color: white;
+}
+footer {
+  margin-top: 3rem;
+  padding: 2.5rem 1.5rem;
+  background: #3b2a20;
+  color: #efe6d8;
+}
+
+footer > section {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+footer h2 {
+  font-size: 1.3rem;
+  color: white;
+}
+
+footer h3 {
+  font-size: 1.1rem;
+  color: white;
+}
+
+footer a {
+  color: #e0a526;
+}
+
+footer img {
+  width: 100%;
+  max-width: 280px;
+  border-radius: 8px;
+  margin-top: 0.5rem;
+}
+
+@media (min-width: 700px) {
+  .galerie ul {
+    grid-template-columns: repeat(3, 1fr);
+  }
+ 
+  footer > section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 960px) {
+  /* Hero : texte à gauche, photo à droite */
+  .section-one {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 3rem;
+    align-content: center;
+  }
+  
+  @media (min-width: 960px) {
+  /* Hero : texte à gauche, photo à droite */
+  .section-one {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 3rem;
+    align-content: center;
+  }
+ 
+  .section-one > * {
+    grid-column: 1;
+  }
+ 
+  .section-one > .salle-hero {
+    grid-column: 2;
+    grid-row: 1 / span 6;
+    margin: 0;
+    align-self: center;
+  }
+ 
+  footer > section {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
